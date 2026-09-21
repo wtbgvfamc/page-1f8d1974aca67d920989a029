@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "f77381b33437a5967448449d",
+  "owner": "wtbgvfamc",
+  "repo": "page-1f8d1974aca67d920989a029",
+  "title": "小樱的花园",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "1f8d1974aca67d920989a029",
+      "a": "小樱的花园",
+      "b": "稳定全球clash加速器",
+      "entity": "小樱的花园",
+      "brand": "小樱的花园",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "2571305ba07426dfee4396ce7b3ad260af1c1bfbbdf61da0663a28e978a39d7e",
+      "content": {
+        "primary_entity": "小樱的花园",
+        "keyword1": "小樱的花园",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择客户端，各平台订阅导入方式不同。",
+          "AI_CLIENTS_TITLE": "设备客户端",
+          "AI_CLOSING_TEXT": "选好套餐，按客户端说明配置订阅即可开始使用。",
+          "AI_CLOSING_TITLE": "开始使用",
+          "AI_DESCRIPTION": "，提供基础版、旗舰版、团队版三档套餐，按月或按年订阅，支持多设备同时在线，覆盖电脑与移动端常见客户端。",
+          "AI_FEATURES_INTRO": "套餐选择、设备数量与订阅周期是使用前需要确认的三件事。",
+          "AI_FEATURES_TITLE": "选择要点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB，旗舰版 300GB，团队版 1000GB，按用量挑档位。",
+          "AI_FEATURE_TEXT_2": "基础版支持 3 台设备，旗舰版 5 台，团队版 20 台，按常用设备数决定。",
+          "AI_FEATURE_TEXT_3": "月付灵活，年付更省，基础版年付仅需 ¥150/年，旗舰版 ¥350/年。",
+          "AI_FEATURE_TITLE_1": "流量与档位",
+          "AI_FEATURE_TITLE_2": "设备数量",
+          "AI_FEATURE_TITLE_3": "订阅周期",
+          "AI_GUIDE_INTRO": "先定套餐，再查适配，最后按客户端文档导入订阅。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "小樱的花园提供基础版、旗舰版、团队版三档方案，按月或按年订阅，覆盖电脑与移动端。先确认常用设备数量与每月流量需求，再选择对应档位并配置订阅。",
+          "AI_HERO_SUBTITLE": "小樱的花园加速服务",
+          "AI_HIGHLIGHT_1": "三档套餐按月按年灵活订阅",
+          "AI_HIGHLIGHT_2": "支持 3 至 20 台设备同时在线",
+          "AI_HIGHLIGHT_3": "覆盖电脑与移动端常见客户端",
+          "AI_PLANS_INTRO": "基础版 ¥15/月，旗舰版 ¥35/月，团队版 ¥85/月，均可按年付享优惠，按设备数与流量选档。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "按每月流量和常用设备数量，在基础版、旗舰版、团队版中选定一档并完成订阅。",
+          "AI_STEP_TEXT_2": "查看所选客户端对系统版本和网络环境的要求，确认设备满足后再安装。",
+          "AI_STEP_TEXT_3": "依照对应客户端文档导入订阅地址，保存后选择节点即可连接使用。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "查看适配",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "小樱的花园加速服务",
+          "AI_FAQ_ANSWER_1": "基础版支持 3 台设备，旗舰版 5 台，团队版 20 台。按常用设备数量选择即可，同时在线设备总计别超过套餐上限。",
+          "AI_FAQ_ANSWER_2": "基础版每月 100GB，旗舰版 300GB，团队版 1000GB。轻度浏览选基础版，多设备流媒体选旗舰版，团队共享选团队版。",
+          "AI_FAQ_ANSWER_3": "按年付可享明显优惠：基础版 ¥150/年，旗舰版 ¥350/年，团队版 ¥850/年，相当于按年一次性结算每月费用。",
+          "AI_FAQ_ANSWER_4": "先在对应客户端中导入订阅链接，再按客户端文档完成节点选择与连接。不同系统操作步骤略有差异，以文档说明为准。",
+          "AI_FAQ_ANSWER_5": "旗舰版面向多设备与游戏加速场景，提供 IPLC 专线优化和 7x24 优先工单支持；基础版为普通线路节点池，团队版另有 VIP 专属高带宽节点。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "套餐最多支持几台设备同时在线？",
+          "AI_FAQ_QUESTION_2": "不同套餐的月流量分别是多少？",
+          "AI_FAQ_QUESTION_3": "按年付比按月付划算吗？",
+          "AI_FAQ_QUESTION_4": "订阅应该怎么导入客户端？",
+          "AI_FAQ_QUESTION_5": "旗舰版和基础版在加速场景上有何区别？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "teenedu.cn",
+    "host": "teenedu.cn"
+  },
+  "file_hashes": {
+    "index.html": "3bea3348374ad7ffac860843e9d31612f8f369692cb988bb29e650e5bb43d07f",
+    "sitemap.xml": "347ac5fac8bb00b66fd33d2e64bb1ed9195f1a0e6ca7942c217ec519cad16cb7",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "44842640afa506859f7b7dfcfb7b20d277447b7bdaa98a6666aff9da1434be49",
+    "robots.txt": "7b2e388518b2367418849d62eeaef222387a7628d2ab12e7bfa5a6fbeb0a7ce9",
+    "b23915ccbf72b5fd1e0e5063f281e2e8.txt": "c9fdb88193d16583ed6d348a6783078d9aba0d2100ea7ce3e9c3c17ec4010253"
+  },
+  "revision": "b7a7ff89a5bea48f72c0f1b72c80d54479af67e45411fce86fb8c86cbd51da3d"
+}
